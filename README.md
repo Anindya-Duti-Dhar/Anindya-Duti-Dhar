@@ -10,7 +10,7 @@
 
 ---
 
-## 👨‍💻 [About Me]
+## 👨‍💻 About Me
 
 🎯 Passionate about building scalable, impactful, and user-friendly mobile apps.  
 💼 Working as Software Engineer at Portonics Limited for Telco and Fintech platforms.  

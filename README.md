@@ -10,7 +10,7 @@
 
 ---
 
-## 👨‍💻 [About Me](https://anindya-duti-dhar.github.io)
+## 👨‍💻 [About Me]
 
 🎯 Passionate about building scalable, impactful, and user-friendly mobile apps.  
 💼 Working as Software Engineer at Portonics Limited for Telco and Fintech platforms.  
@@ -61,9 +61,6 @@ Firebase, Azure, Git, GitHub Actions, REST APIs, SQLite, Room, Hive
   
 - **Internal MIS App**  
   Internal MIS app deployed in 5+ countries (e.g. [**Onamika**](https://play.google.com/store/apps/details?id=com.scibd.sciOnamikaa) and [**FRM**](https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.frm)).
-
-## 🚀 Personal Website
-**[Portfolio](https://anindya-duti-dhar.github.io)**
 
 ---
 

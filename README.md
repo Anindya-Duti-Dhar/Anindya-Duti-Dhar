@@ -1,74 +1,85 @@
 <!-- GitHub Profile README for Anindya Duti Dhar -->
 
-<h1 align="center">👋 Hi, I'm Anindya Duti Dhar</h1>
+<h1 align="center">Hi, I'm Anindya Duti Dhar 👋</h1>
+
+<h3 align="center">Senior Mobile Engineer · Flutter & Android Tech Lead · AI-Native</h3>
 
 <p align="center">
-  Flutter & Android Specialist | Agile Project Manager | Software Engineering Lead | 9+ Years of Experience  
-  <br>
-  📍 Dhaka, Bangladesh | 🚀 Built solutions for 25+ countries
+  10+ years building production mobile apps used by <b>50M+ people</b> across <b>25+ countries</b>.<br>
+  Senior Software Engineer at <a href="https://portonics.com/portfolio">Portonics</a> · ex-Team Lead, Mobile Apps at Save the Children International
 </p>
 
+<p align="center">
+  <a href="https://anindya-duti-dhar.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://drive.google.com/file/d/1eY7hqub2NTzL21g29KE0yB4zAO_0tUgJ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/anindya-duti-dhar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:anindyadutidhar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<!-- TODO: fill in what you are open to, e.g. "🔎 Open to Senior / Lead Mobile Engineer roles · Remote or relocation" -->
+<p align="center"><b>🔎 Open to Senior / Lead Mobile Engineer roles · Remote-friendly</b></p>
+
 ---
 
-## 👨‍💻 About Me
+## ⚡ At a glance
 
-🎯 Passionate about building scalable, impactful, and user-friendly mobile apps.  
-💼 Working as Software Engineer at Portonics Limited for Telco and Fintech platforms.  
-💼 7+ years Led mobile app teams at Save the Children International.  
-📱 Published cross-platform and native Android apps improving early learning and child wellbeing.  
-🎓 B.Sc. in Computer Science and Engineering (PSTU) | Medium of instruction: English.
+| 10+ years | 50M+ users | 20+ apps shipped | 10+ engineers led | 25+ countries |
+|:---:|:---:|:---:|:---:|:---:|
 
----
+- 📱 **Ship** production Flutter and native Android (Kotlin, Jetpack Compose) apps for telco, fintech, health and education.
+- 🧭 **Lead** mobile teams: architecture, code review, CI/CD and Agile delivery for 10+ engineers.
+- 🤖 **Work AI-native**: Claude Code, Codex, OpenAI / Claude APIs and local LLMs (Ollama) in daily engineering, plus AI features inside products.
+- 📶 **Build offline-first** apps with BLE, printers, biometrics and QR for real field conditions.
 
-## 🧰 My Tech Stack
+## 🏆 Impact highlights
 
-**Languages & Frameworks:**  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) 
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) 
+- Building **My Robi** (50M+ downloads) and **My Cirkle** (10M+) telecom super-apps at Portonics.
+- Cut release time by **30%** by leading Bitbucket Pipelines CI/CD.
+- Built **Signal**, an AI pull-request reviewer that checks PRs against custom Android rule packs using OpenAI structured outputs or local models.
+- Led **10+ engineers** delivering **15+ apps** across **25+ countries** at Save the Children, including Bangladesh's nationwide **IMCI** child-health platform.
+- In-house frameworks (now **[RapidFire](https://pub.dev/packages/rapidfire)** on pub.dev) sped up new app development by **50%**.
+- Offline-first, multilingual apps supporting **200K+ beneficiaries**.
+
+## 🚀 Featured work
+
+| Product | What I did | Stack | Links |
+|---|---|---|---|
+| **My Robi** · Telecom super-app, 50M+ downloads | Feature delivery, performance, CI/CD | Kotlin, Jetpack Compose | [Play](https://play.google.com/store/apps/details?id=net.omobio.robisc) · [App Store](https://apps.apple.com/us/app/my-robi/id963785828) |
+| **My Cirkle** · Telecom lifestyle app, 10M+ downloads | Feature delivery, performance | Kotlin, Jetpack Compose | [App Store](https://apps.apple.com/us/app/my-cirkle-bangladesh/id1257541659) |
+| **Cross Connect: Prayer & Bible** · AI product | Built the app with conversational AI and Bluetooth/IoT | Flutter, AI integration, BLE | [Play](https://play.google.com/store/apps/details?id=com.wisdom_wear.cross_connect) · [App Store](https://apps.apple.com/us/app/cross-connect-prayer-bible/id6748592295) |
+| **Signal** · AI PR review tool | Designed and built | OpenAI structured outputs, Ollama, GitHub API | — |
+| **RapidFire** · Open-source Flutter framework | Author | Flutter, Dart | [pub.dev](https://pub.dev/packages/rapidfire) |
+| **Your Voice** · Child feedback & safeguarding | Built voice-enabled app | Flutter, speech-to-text, TTS | [Play](https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.your_voice) · [Details](https://techhub.savethechildren.net/en/project-details-page/child-friendly-response-%28cfr%29-app) |
+| **IMCI Clinical Assessment** · Nationwide child-health app | Led build | Java, Android, SQLite | [Details](https://techhub.savethechildren.net/en/project-details-page/imci-assessment-application) |
+| **SC EMERALD** · Health records, Rohingya response | Built app with BLE, printer, QR | Android, Java | [Play](https://play.google.com/store/apps/details?id=scibd.rr.health.rr_health) · [Details](https://techhub.savethechildren.net/en/project-details-page/emerald) |
+
+➡️ More products (GlideGo, Ondesk BTH, FRM) on my **[portfolio](https://anindya-duti-dhar.github.io/#portfolio)**.
+
+## 🧰 Tech stack
+
+**Mobile**  
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white)  
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
-**Architecture & Patterns:**  
-Clean Architecture, MVVM, MVP, State Management, Repository Pattern
+**Architecture:** Clean Architecture · MVVM · BLoC/Cubit · Hilt/Dagger · Coroutines · Room/SQLite · offline sync  
+**Delivery:** ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket%20Pipelines-0052CC?logo=bitbucket&logoColor=white) ![Fastlane](https://img.shields.io/badge/Fastlane-00F200?logo=fastlane&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white) · unit, widget & integration tests  
+**AI:** ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white) · Claude Code · Codex · structured outputs · speech-to-text / TTS  
+**Connected:** BLE & IoT · WebRTC · payments · Google Maps · push notifications · printers & biometric devices
 
-**Tools & Platforms:**  
-Firebase, Azure, Git, GitHub Actions, REST APIs, SQLite, Room, Hive
+## 📂 Open-source & code samples
 
----
+- [**codebase**](https://github.com/Anindya-Duti-Dhar/codebase): Flutter clean architecture with Cubit, Dio and connectivity handling.
+- [**JetpackComposeOnBoarding**](https://github.com/Anindya-Duti-Dhar/JetpackComposeOnBoarding): onboarding, login and registration flows in Jetpack Compose.
+- [**RapidFire**](https://pub.dev/packages/rapidfire): Flutter starter framework on pub.dev.
 
-## 🚀 [Featured Projects](https://play.google.com/store/apps/developer?id=Save+the+Children+in+Bangladesh)
+## 🎓 Education
 
-- **Telco and Fintech Apps**  
-  High traffic mobile apps for Fintech and Telco platforms serving 50M+ users accross the world (details are in [**Company Portfolio**](https://portonics.com/portfolio)).
-
-- **mHealth Apps**  
-  Health assessment & history tracking and hospital management apps deployed Nationwise and also in 3+ countries (e.g. [**IMCI**](https://techhub.scibd.info/en/project-page/imci-assessment-application) and [**EMERALD**](https://techhub.scibd.info/en/project-page/emerald)).
-
-- **Biometric Registration App**  
-  User Registration App with Fingerprint scanning device and bluetooth printer device integration using Android Native architecture.
-
-- **Live Streaming App**  
-  Native Android live streaming and real-time audio-video chat apps using XMPP, WebRTC, Openfire (server).
-  
-- **Learning Apps**  
-  E-learning apps for children deployed in 5+ countries (e.g. [**Learning Tree**](https://techhub.scibd.info/en/project-page/imci-assessment-application) and [**Your Voice**](https://techhub.scibd.info/en/project-page/child-friendly-response-(cfr)-app)).
-
-- **AI Based App**  
-  Internal enterprise app for efficient meeting room booking and staff directory management with AI based Solution.
-
-- **Food Restaurant Management App**  
-  Restaurant order management app with bluetooth printer device integration using Android Native architecture.
-  
-- **Internal MIS App**  
-  Internal MIS app deployed in 5+ countries (e.g. [**Onamika**](https://play.google.com/store/apps/details?id=com.scibd.sciOnamikaa) and [**FRM**](https://play.google.com/store/apps/details?id=com.techhub.bangladesh.scibd.frm)).
+B.Sc. in Computer Science & Engineering, Patuakhali Science and Technology University · Fluent in English
 
 ---
 
-## 📫 Let’s Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anindya-duti-dhar/)  
-📧 anindyadutidhar@gmail.com
-
----
-
-_“Code with impact, lead with empathy.”_
+<p align="center"><i>Code with impact, lead with empathy.</i></p>

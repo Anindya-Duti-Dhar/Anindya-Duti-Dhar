@@ -6,7 +6,7 @@
 
 <p align="center">
   10+ years building production mobile apps used by <b>50M+ people</b> across <b>25+ countries</b>.<br>
-  Senior Software Engineer at <a href="https://portonics.com/portfolio">Portonics</a> · ex-Team Lead, Mobile Apps at Save the Children International
+  Senior Software Engineer at <a href="https://www.portonics.com/">Portonics</a> · ex-Team Lead, Mobile Apps at <a href="https://techhub.savethechildren.net/en">Save the Children International</a>
 </p>
 
 <p align="center">

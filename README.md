@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://anindya-duti-dhar.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://drive.google.com/file/d/1eY7hqub2NTzL21g29KE0yB4zAO_0tUgJ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
+  <a href="https://drive.google.com/file/d/1OxR_jdRNpx34WmbC1DhzqcD6hXxBRvOp/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/anindya-duti-dhar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anindyadutidhar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
